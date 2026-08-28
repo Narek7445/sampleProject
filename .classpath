@@ -1,0 +1,1305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry output="output/resources/test" kind="src" path="src/test/resources">
+		<attributes>
+			<attribute name="test" value="true"/>
+			<attribute name="optional" value="true"/>
+			<attribute name="gradle.buildServer" value="true"/>
+			<attribute name="resource" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry output="output/classes/java/test" kind="src" path="src/test/java">
+		<attributes>
+			<attribute name="test" value="true"/>
+			<attribute name="optional" value="true"/>
+			<attribute name="gradle.buildServer" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry output="output/classes/java/main" kind="src" path="src/main/java">
+		<attributes>
+			<attribute name="optional" value="true"/>
+			<attribute name="gradle.buildServer" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry output="output/classes/java/test" kind="src" path="output/generated/sources/annotationProcessor/java/test">
+		<attributes>
+			<attribute name="test" value="true"/>
+			<attribute name="optional" value="true"/>
+			<attribute name="gradle.buildServer" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry output="output/classes/java/main" kind="src" path="output/generated/sources/annotationProcessor/java/main">
+		<attributes>
+			<attribute name="optional" value="true"/>
+			<attribute name="gradle.buildServer" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="output" path="bin/default"/>
+	<classpathentry output="bin/main" kind="src" path="src/main/resources">
+		<attributes>
+			<attribute name="gradle_scope" value="main"/>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-21/"/>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus/0.6.18/4ad21f69dd25cb0d5ee21e4d7b311662f9a5da0c/vividus-0.6.18-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus/0.6.18/773d9c3c01622426e92c57c8ff4ba066646c1f76/vividus-0.6.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-plugin-web-app/0.6.18/1c588f631403a5d3900f8d6d26a8518181fd16b1/vividus-plugin-web-app-0.6.18-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-plugin-web-app/0.6.18/5b12c389fa5056a30c5f958d4a68462509b35b3a/vividus-plugin-web-app-0.6.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-engine/0.6.18/a191b28c1b91e8784e6e78facb221269e8501aa8/vividus-engine-0.6.18-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-engine/0.6.18/fc32341d18daca1cabe8d7e41271d612854c8e7c/vividus-engine-0.6.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-extension-selenium/0.6.18/ea15ea0d6a38f4e3b337e5130f7f0c72c814ebec/vividus-extension-selenium-0.6.18-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-extension-selenium/0.6.18/37bfade6be957c1a6f79f5ea4a084eda79ad843c/vividus-extension-selenium-0.6.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-extension-ui/0.6.18/a5d04bb358042edf1eef13a1646856c491404044/vividus-extension-ui-0.6.18-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-extension-ui/0.6.18/7491144ea1e18ad9a0974e26c0abb62f54e59581/vividus-extension-ui-0.6.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-extension-web-app/0.6.18/86fa8d3bc0b83b4867098ec238825149d29ff785/vividus-extension-web-app-0.6.18-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-extension-web-app/0.6.18/6bb25868c64b20c4b0c5acd9955620c728727fdb/vividus-extension-web-app-0.6.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-http-client/0.6.18/83b99fc3260e7a6816abba64d8e26f9eb1a8e2b3/vividus-http-client-0.6.18-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-http-client/0.6.18/1d4e643fa37fb9fa30bf04a267cae60ae5e2ec41/vividus-http-client-0.6.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-reporter/0.6.18/9ca773d5d6fdd3b3328577c9946db01f87e63824/vividus-reporter-0.6.18-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-reporter/0.6.18/4669d51e05e0e006625bcdcea765eea840ae2433/vividus-reporter-0.6.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-test-context/0.6.18/db189cb37778a159beddc872d357f77bd3c9cb0f/vividus-test-context-0.6.18-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-test-context/0.6.18/b408c13c9d395b3da3682909f719c869a752f8fd/vividus-test-context-0.6.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.appium/java-client/9.2.2/ff777f018d28ee2b389e78896e257729c7d79ec5/java-client-9.2.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.appium/java-client/9.2.2/78fb3bfd6bb6f0c411470e500f95eacdd4522da/java-client-9.2.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-support/4.33.0/f6ad61fdba08adb17708fe33636bbfd1a0d6b577/selenium-support-4.33.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-support/4.33.0/4994820bf2866e5407afcb89e721bfba38a836fa/selenium-support-4.33.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.github.pazone/ashot/4351741a39/9234c5e48a871a89530138e418a82b3b29da68f5/ashot-4351741a39-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.github.pazone/ashot/4351741a39/9c7fe3653092cc645ba74bed912841759b15013c/ashot-4351741a39.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-remote-driver/4.33.0/d277fe614f5f0555a8b449b4924435fc0df694e1/selenium-remote-driver-4.33.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-remote-driver/4.33.0/22424dd246722763a35623d94f7a2b0299bfa5de/selenium-remote-driver-4.33.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-api/4.33.0/c01f4012b1fc7ceea920286792253eb2291f00e3/selenium-api-4.33.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-api/4.33.0/8805e9fe7b20f4e325ca392d0e869482cf977d0e/selenium-api-4.33.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-http/4.33.0/4f072af8be9cb8e79e7f0debe80cdbcf7f306f0f/selenium-http-4.33.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-http/4.33.0/8e72bf24c45ea591faf205ca7323339a0ab0c164/selenium-http-4.33.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-json/4.33.0/7894be636a39c73d5c2d02c2068fd674157852ad/selenium-json-4.33.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-json/4.33.0/29358392fe46e47a9b12411cb8ab4376af1d0f68/selenium-json-4.33.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-manager/4.33.0/ffd6998b5632d655587b56e2372248da6aae028c/selenium-manager-4.33.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-manager/4.33.0/110b0565298889ab4f971b29dfc00b775c3c062/selenium-manager-4.33.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/jbehave-core/6.0.0-alpha.11/f0e0f78e84c17e6d8cee26c39e0c2f0c56eeb58f/jbehave-core-6.0.0-alpha.11-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/jbehave-core/6.0.0-alpha.11/b8a88485a740046b95dd41791a7ccc90662f942c/jbehave-core-6.0.0-alpha.11.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.hamcrest/hamcrest/3.0/9344495cae4f29f88b2e3d8927878dca65cb42bd/hamcrest-3.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.hamcrest/hamcrest/3.0/8fd9b78a8e6a6510a078a9e30e9e86a6035cfaf7/hamcrest-3.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents.client5/httpclient5/5.6.1/22dc316e7d50e72033dd8321ed4b488e9dafab69/httpclient5-5.6.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents.client5/httpclient5/5.6.1/b418ba210ace28adf920f1decf64d673953d07cf/httpclient5-5.6.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.github.valfirst.browserup-proxy/browserup-proxy-core/3.3.0/5b5b5befc7246eb080e99e97f6d3a5ce5cec8de/browserup-proxy-core-3.3.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.github.valfirst.browserup-proxy/browserup-proxy-core/3.3.0/b5c8f9e5468843fb0f92b69788971b413c7e0506/browserup-proxy-core-3.3.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.junit.jupiter/junit-jupiter/5.10.1/4e79ee610aff59d79b5f229252ded392b7d48fd1/junit-jupiter-5.10.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.junit.jupiter/junit-jupiter/5.10.1/6e5c7dd668d6349cb99e52ab8321e73479a309bc/junit-jupiter-5.10.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.junit.vintage/junit-vintage-engine/5.10.1/d1bbf12ee57f9bbd3054d3ae529c0f250281e05a/junit-vintage-engine-5.10.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.junit.vintage/junit-vintage-engine/5.10.1/25cf537c2c253e83ea23eb605310947661c6f763/junit-vintage-engine-5.10.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.junit.platform/junit-platform-engine/1.10.1/886c197f5fcfe9eaf0d1dde20aa1bd3abd653f44/junit-platform-engine-1.10.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.junit.platform/junit-platform-engine/1.10.1/f32ae4af74fde68414b8a3d2b7cf1fb43824a83a/junit-platform-engine-1.10.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.junit.jupiter/junit-jupiter-params/5.10.1/1add8e4310a408675f46eae8acafe6b2b72232e5/junit-jupiter-params-5.10.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.junit.jupiter/junit-jupiter-params/5.10.1/c8f15d4e99940c4564098af78c10809c00fdca06/junit-jupiter-params-5.10.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.junit.jupiter/junit-jupiter-api/5.10.1/b281dbb5921ce56b37b6e07a2502f663ca6c8db6/junit-jupiter-api-5.10.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.junit.jupiter/junit-jupiter-api/5.10.1/eb90c7d8bfaae8fdc97b225733fcb595ddd72843/junit-jupiter-api-5.10.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.junit.platform/junit-platform-commons/1.10.1/ba681bcc1df2c719bf3b8ddb297e65eadb9d7499/junit-platform-commons-1.10.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.junit.platform/junit-platform-commons/1.10.1/2bfcd4a4e38b10c671b6916d7e543c20afe25579/junit-platform-commons-1.10.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.junit.platform/junit-platform-launcher/1.10.1/62c17608a285a6246ed1f6c8112eddd075c0a957/junit-platform-launcher-1.10.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.junit.platform/junit-platform-launcher/1.10.1/ce85bf5e38bee0989ded9bd468dd4ff78dc0cfa8/junit-platform-launcher-1.10.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.github.littleproxy/littleproxy/2.7.0/b1a18dc614fc264020888a019e2d947b446f3c4e/littleproxy-2.7.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.github.littleproxy/littleproxy/2.7.0/36dd1a0680f7c141ec6eb4f74d18303e0d2e38ea/littleproxy-2.7.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-lang3/3.20.0/b454ed6abe94bef0843735fa4496b05c05206cac/commons-lang3-3.20.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-lang3/3.20.0/65897b3e5731220962e659e001904af3c3cbeba9/commons-lang3-3.20.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.codehaus.plexus/plexus-utils/4.0.0/9f174526169062e70ccaf5487298acb493968554/plexus-utils-4.0.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.codehaus.plexus/plexus-utils/4.0.0/ff00a04ba971655ed10e9fb93bce0ed3014e9477/plexus-utils-4.0.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.thoughtworks.paranamer/paranamer/2.8/8f3421a8203053a6ab4b74f76a0550d21eee8cfe/paranamer-2.8-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.thoughtworks.paranamer/paranamer/2.8/619eba74c19ccf1da8ebec97a2d7f8ba05773dd6/paranamer-2.8.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents.core5/httpcore5-h2/5.4/874f7a23101c719530dd71b607de5c7bba74fbc2/httpcore5-h2-5.4-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents.core5/httpcore5-h2/5.4/83cdd62ef3140664f46be59c2c2727141d1c5a32/httpcore5-h2-5.4.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents.core5/httpcore5/5.4/eb0d33521259b22b4d84921bdd0d78c8dbb7f9f9/httpcore5-5.4-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents.core5/httpcore5/5.4/e40011ec0dae056466399f8e414ede4772001621/httpcore5-5.4.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.slf4j/slf4j-api/2.0.17/d7da5e7fecb3544b1e32f86dc0ef5d5ecf9f381b/slf4j-api-2.0.17-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.slf4j/slf4j-api/2.0.17/d9e58ac9c7779ba3bf8142aff6c830617a7fe60f/slf4j-api-2.0.17.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-all/4.2.12.Final/85f3f6e21f6b11124f693b658187b2d7d173128c/netty-all-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/de.sstoehr/har-reader/2.5.0/b44332b3e0a5028f2e82e65981b37654168e6a76/har-reader-2.5.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/de.sstoehr/har-reader/2.5.0/28437b1b98fd72ba6e4ac31dabc0e0f169d510fd/har-reader-2.5.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.google.auto.service/auto-service-annotations/1.1.1/b855be4f39e0fe5bb27dd137fd37dd4c4e2c2f5a/auto-service-annotations-1.1.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.google.auto.service/auto-service-annotations/1.1.1/da12a15cd058ba90a0ff55357fb521161af4736d/auto-service-annotations-1.1.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy/1.17.5/70360da9a737b4a42440da90440752424656d66f/byte-buddy-1.17.5-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy/1.17.5/88450f120903b7e72470462cdbd2b75a3842223c/byte-buddy-1.17.5.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-exporter-logging/1.50.0/c56971a28d2823f9fa8732a2601b6fed7321b354/opentelemetry-exporter-logging-1.50.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-exporter-logging/1.50.0/f346b37a6c02428fc4606a089566c87ad82dc211/opentelemetry-exporter-logging-1.50.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.50.0/aa0928d2e338299489245a48ae5b4fb329907864/opentelemetry-sdk-extension-autoconfigure-1.50.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.50.0/ad69f784c48db4bdc216f90fddead6c7e26b0727/opentelemetry-sdk-extension-autoconfigure-1.50.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.50.0/f3656261117f3307aac33f72e4138c12124604bf/opentelemetry-sdk-extension-autoconfigure-spi-1.50.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.50.0/47676b3c16db83a30b002d0e9cd9e6405236dd21/opentelemetry-sdk-extension-autoconfigure-spi-1.50.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-sdk/1.50.0/a80efdbce9e8783b98a8e853735a482bdc99547d/opentelemetry-sdk-1.50.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-sdk/1.50.0/1c6ffdd0bf5a3e42154912f0ab1b1bbd73499af1/opentelemetry-sdk-1.50.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-sdk-trace/1.50.0/df50d7b8d8e599a502aad38b0df59bb632b8b3e4/opentelemetry-sdk-trace-1.50.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-sdk-trace/1.50.0/19d60d3b72aa2d0d89a02361eedf7157ecc1fc7d/opentelemetry-sdk-trace-1.50.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-sdk-metrics/1.50.0/f3a2801fddffec778585718ba2ac7946d92a5389/opentelemetry-sdk-metrics-1.50.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-sdk-metrics/1.50.0/49432de0171798f671bda82bf7eef6ae283b3b7d/opentelemetry-sdk-metrics-1.50.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-sdk-logs/1.50.0/7285c5fe27e7b0f4f6b4f759a4f11bbf2971eab8/opentelemetry-sdk-logs-1.50.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-sdk-logs/1.50.0/fb7ace15eca8878a2c3cf86320ed1d2fd1c0f206/opentelemetry-sdk-logs-1.50.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-sdk-common/1.50.0/44c64910ffd7c8008e0351ae022308c7acbb53f2/opentelemetry-sdk-common-1.50.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-sdk-common/1.50.0/928c43d75cd0675070d38d041973370823d6face/opentelemetry-sdk-common-1.50.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-api/1.50.0/55013fd5587fb3f527a9b13c55d82d2db9dcb3e/opentelemetry-api-1.50.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-api/1.50.0/83a69114c56ff2664d21906c62431bceb1c294ed/opentelemetry-api-1.50.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-context/1.50.0/34222bd789062693a7b91612b698586d08901d4d/opentelemetry-context-1.50.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-context/1.50.0/dcdc20a193e82d66ecf5a1a978a799bc19e9b210/opentelemetry-context-1.50.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-os/4.33.0/92ed2e5115f1f813de0859cf521c5cd3627610f9/selenium-os-4.33.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-os/4.33.0/2e7ab2c1b46c9002de68078fae3bbba8aeefb9e9/selenium-os-4.33.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/junit/junit/4.13.2/33987872a811fe4d4001ed494b07854822257f42/junit-4.13.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/junit/junit/4.13.2/8ac9e16d933b6fb43bc7f576336b8f4d7eb5ba12/junit-4.13.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec/4.2.12.Final/63537cc662fdade2f9609dbc1a1fbc921fe3b022/netty-codec-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec/4.2.12.Final/67b917da20425d325081eb056883b47e1671430/netty-codec-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-haproxy/4.2.12.Final/d8e59d1561940e3dbc94023f1f7d4d288f6070f3/netty-codec-haproxy-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-haproxy/4.2.12.Final/391d85df8a2b8c6d8aee5cff85a4e6b3007c9475/netty-codec-haproxy-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-handler-proxy/4.2.12.Final/e1f3c6361b9d5f427501afd67a0fa208fc91acdc/netty-handler-proxy-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-handler-proxy/4.2.12.Final/2304d930dcd2c2ba3537318395361944938e3d42/netty-handler-proxy-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http/4.2.12.Final/eb099c16c353923e83434bfbd7e380ba9d531ee2/netty-codec-http-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http/4.2.12.Final/8dbaa045acc60abf333d428dca4339ce36423bd0/netty-codec-http-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-compression/4.2.12.Final/a2bf439c8678e8f9fcf552ee6cd1dd562b70af5d/netty-codec-compression-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-compression/4.2.12.Final/aa0849118167bc727a8dbdaeccc45d56c1f1e8fb/netty-codec-compression-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-socks/4.2.12.Final/7f936100cb458214b9277b03894e64ab072ac2da/netty-codec-socks-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-socks/4.2.12.Final/e7114ff84cea11086b33367468f5cae16aa727a8/netty-codec-socks-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-protobuf/4.2.12.Final/a07d1ee0dcf9f09693d98dc91106f029e70d53eb/netty-codec-protobuf-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-protobuf/4.2.12.Final/7e6fc323518e56cc57a5d0769e1d03140cf111d9/netty-codec-protobuf-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-marshalling/4.2.12.Final/9c7eafd35f8a83f0bd8ef951c8265b3955b75901/netty-codec-marshalling-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-marshalling/4.2.12.Final/c05e35c4309627b3148104f9f14be7fd6cff690/netty-codec-marshalling-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-handler/4.2.12.Final/59b59c1b93f127225a7f3472d0d4fb3b2dc549ea/netty-handler-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-handler/4.2.12.Final/1ccb2b1eed54ce049b3ff39fde225014526ab6a0/netty-handler-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-base/4.2.12.Final/5c971f185b8ef8eacb75234dd3a07bbf69f8856e/netty-codec-base-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-base/4.2.12.Final/381b47a0cdd126010a7df1c25d25d7bf55c4fddb/netty-codec-base-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-unix-common/4.2.12.Final/b08ea153bfd8fdbc6d771ee88032762543b97235/netty-transport-native-unix-common-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-unix-common/4.2.12.Final/8f8e5e39fcf6bebc8ec4c1d855f4f1335756c50e/netty-transport-native-unix-common-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport/4.2.12.Final/f15e2f4f38586d140eadaf798a00d48fa1a7c58b/netty-transport-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport/4.2.12.Final/e9d42074c3d96cf31ce57cc58f6de6f31959b7a8/netty-transport-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-buffer/4.2.12.Final/555eb424e1263bc05541a2c3762403488cfb0a8c/netty-buffer-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-buffer/4.2.12.Final/a1b3a6a4ebaf546860eb119d4e462cd300976ae3/netty-buffer-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-dns/4.2.12.Final/51f720a62a3f8e5887a0f7025160b9cd6477e673/netty-codec-dns-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-dns/4.2.12.Final/d65d2be0cd872c5bb08378b4090232ea3d50793c/netty-codec-dns-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http2/4.2.12.Final/2a84ce2758181e06f82896f8e3feeb96fd6dc0a0/netty-codec-http2-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http2/4.2.12.Final/383b786cfc2549978390a2881ff3c146cc22bb54/netty-codec-http2-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http3/4.2.12.Final/e101928302533906eda2a3e7ed507de2dffaabca/netty-codec-http3-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http3/4.2.12.Final/4c1d110b95a00688f288bc93d11acb6dba3466ca/netty-codec-http3-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.jctools/jctools-core/4.0.5/a763a353072914f43e214fee538a25acabb1209f/jctools-core-4.0.5-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.jctools/jctools-core/4.0.5/9ab38ca19877236986db4894ef1400a7ca23db80/jctools-core-4.0.5.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-memcache/4.2.12.Final/2c10aa524a908352e8523e4cb58530951c68d180/netty-codec-memcache-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-memcache/4.2.12.Final/e10ce414808e067ac9c096a900930d094c90c6b9/netty-codec-memcache-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-mqtt/4.2.12.Final/682304e06eb472f46fdae2b6f1f766a89c22fcb8/netty-codec-mqtt-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-mqtt/4.2.12.Final/348f6b4f824f7c0bc2989a9d8f990b8acff034b4/netty-codec-mqtt-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-redis/4.2.12.Final/f9444aa2c175a4076039b4f27a9b292b075a9bff/netty-codec-redis-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-redis/4.2.12.Final/19e84b79e07fb3af95e8296f57825cc9a907039e/netty-codec-redis-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-smtp/4.2.12.Final/386ee6e2d8b8478bb741021b691cf641f466ebad/netty-codec-smtp-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-smtp/4.2.12.Final/f046b2f2e6269930077adec06b7f4791990d1e37/netty-codec-smtp-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-stomp/4.2.12.Final/8f70e1d665631948e1f8911b41848d48393844ae/netty-codec-stomp-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-stomp/4.2.12.Final/dad8803b8e3c179078b91c3755f4681237bfc5d9/netty-codec-stomp-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-xml/4.2.12.Final/e6c71a11f36b6030102966cee81251464af73b5/netty-codec-xml-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-xml/4.2.12.Final/5d996c7934903fc9455a9c8aa0d0c23234fd2af9/netty-codec-xml-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver/4.2.12.Final/d36ebdbc28a2c195215e738e43b6a96517d86d22/netty-resolver-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver/4.2.12.Final/c59aa586a12e62d80207a00f9cf18eedf69d1012/netty-resolver-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-common/4.2.12.Final/51f161039bbcf125a453b94de9a27be78801870d/netty-common-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-common/4.2.12.Final/d35ffb9bf5cc0e05ae7408cf6a682b62dceceafc/netty-common-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-handler-ssl-ocsp/4.2.12.Final/406438315588b1b56c66024dfd5f8dbbe2669fbc/netty-handler-ssl-ocsp-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-handler-ssl-ocsp/4.2.12.Final/b1118d0f3e854663a4c80250d90b2ce233b9596d/netty-handler-ssl-ocsp-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns/4.2.12.Final/457f677154dd4698208dad133d49e72be1faf2f4/netty-resolver-dns-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns/4.2.12.Final/c7eeea93db8a94947732e318423e5c0d8746e6a9/netty-resolver-dns-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-rxtx/4.2.12.Final/6c257ec224eccf6795a11ab7b824193ffb572e88/netty-transport-rxtx-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-rxtx/4.2.12.Final/300fbc26dcb0c8e34576f0583fce46509cd44194/netty-transport-rxtx-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-sctp/4.2.12.Final/2ebf85ada4360077436827b8e1b071eb0f818b62/netty-transport-sctp-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-sctp/4.2.12.Final/96a92fdb6f94afc837444b00c65306730bcf1962/netty-transport-sctp-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-udt/4.2.12.Final/5e79a1e41055bacbd5c34b25dbbcfe686d693598/netty-transport-udt-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-udt/4.2.12.Final/f8b37fc2abdacc42bd7eb1cf4386e2f5a79fb328/netty-transport-udt-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-classes-epoll/4.2.12.Final/dca7866eb69b30a8eb8020be58646aaf8cf8ba11/netty-transport-classes-epoll-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-classes-epoll/4.2.12.Final/208f99e5eb334344c51eb921563cd04a3458df66/netty-transport-classes-epoll-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-classes-kqueue/4.2.12.Final/ca3844adcf1cbabeff16b3f3392020c8015596d2/netty-transport-classes-kqueue-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-classes-kqueue/4.2.12.Final/eda51852a1d97bf459fb354b1cf0fd9eb679a171/netty-transport-classes-kqueue-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns-classes-macos/4.2.12.Final/a8102c8bced79a0e66794cf2e20123f0fa5bf083/netty-resolver-dns-classes-macos-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns-classes-macos/4.2.12.Final/58388fa99f61a3e6874387e10107a809de16f561/netty-resolver-dns-classes-macos-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-classes-io_uring/4.2.12.Final/4afa0a226b39f786798ff139b81fd316180afdd5/netty-transport-classes-io_uring-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-classes-io_uring/4.2.12.Final/be600809d09def6a5b976fc711a397bae978b596/netty-transport-classes-io_uring-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-classes-quic/4.2.12.Final/5e52193ca8d286613f3ce85a7957da3ba79650d8/netty-codec-classes-quic-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-classes-quic/4.2.12.Final/7b393e85c2017ad4f63ac5cc8700babd28934061/netty-codec-classes-quic-4.2.12.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.lmax/disruptor/4.0.0/35e28c2865b5d86e1297c1c0d62ab01d4ff1b228/disruptor-4.0.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.lmax/disruptor/4.0.0/9e77a6b0b1d3d0dac3e9f7f63535dad8ef217cbc/disruptor-4.0.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.opentest4j/opentest4j/1.3.0/afb8ff23cffb021c56f333953aebfe6e8818568e/opentest4j-1.3.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.opentest4j/opentest4j/1.3.0/152ea56b3a72f655d4fd677fc0ef2596c3dd5e6e/opentest4j-1.3.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.hamcrest/hamcrest-core/1.3/1dc37250fbc78e23a65a67fbbaf71d2e9cbc3c0b/hamcrest-core-1.3-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.hamcrest/hamcrest-core/1.3/42a25dc3219429f0e5d060061f71acb49bf010a0/hamcrest-core-1.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.google.guava/failureaccess/1.0.3/18ed910a9966320b5ccfdfc3dbabbd1afd3d40e0/failureaccess-1.0.3-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.google.guava/failureaccess/1.0.3/aeaffd00d57023a2c947393ed251f0354f0985fc/failureaccess-1.0.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.google.guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/b421526c5f297295adef1c886e5246c39d4ac629/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.jspecify/jspecify/1.0.0/f1a67bbcf2f9f282baf3821046563983f16ca9b2/jspecify-1.0.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.jspecify/jspecify/1.0.0/7425a601c1c7ec76645a78d22b8c6a627edee507/jspecify-1.0.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.google.j2objc/j2objc-annotations/3.1/4922f4d62bdf4544fe79e85d4fba0eb42b78312b/j2objc-annotations-3.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.google.j2objc/j2objc-annotations/3.1/a892ca9507839bbdb900d64310ac98256cab992f/j2objc-annotations-3.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-allure-adaptor/0.6.18/94d8df742559e7cf9bd8c93c1e77d06f7ce86dca/vividus-allure-adaptor-0.6.18-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-allure-adaptor/0.6.18/3a6885d7c202310d9f4a4e8b0deb563dab529bee/vividus-allure-adaptor-0.6.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-analytics/0.6.18/ab57ded4f5f19fa1ff8d4aa38074c08cdd3dc76e/vividus-analytics-0.6.18-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-analytics/0.6.18/835a02f8626f072062a8bc696839e8bf5097449/vividus-analytics-0.6.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-soft-assert/0.6.18/673f3867021a317c284c44e0a8157aec40d141c6/vividus-soft-assert-0.6.18-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-soft-assert/0.6.18/8c9ffac3c9f6ed1f93572ab7db4548f1abcfcd0d/vividus-soft-assert-0.6.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-util/0.6.18/37ca362b36532b60af0a1384fc5427a8b6066fc6/vividus-util-0.6.18-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/vividus-util/0.6.18/a37c1bc6e999e27f1a405e6c070f5f3a73ac111b/vividus-util-0.6.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.github.qa-guru.allure-notifications/allure-notifications-api/4.11.0/828cd7e7da3b593316e64c171a0d96a9ee7b198a/allure-notifications-api-4.11.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.github.qa-guru.allure-notifications/allure-notifications-api/4.11.0/b8b9adc0a666017f3038e78579d9fbfc002e7681/allure-notifications-api-4.11.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.codeborne/selenide/7.9.3/c9c5b351ef8a8ab26e3fef446307a379d6f575ef/selenide-7.9.3-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.codeborne/selenide/7.9.3/81a7cf9510bf3d7bf312a77890d47c50c06c78cd/selenide-7.9.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.github.bonigarcia/webdrivermanager/6.3.4/60acffa2831e90f50e95edb1dc017a7cc39c11af/webdrivermanager-6.3.4-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.github.bonigarcia/webdrivermanager/6.3.4/12744c4ce9a7bb3cb2d156207cdc337ce1957db2/webdrivermanager-6.3.4.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-slf4j2-impl/2.25.4/5fdd4bc3237aa15bf092cd9d423353627f2c7030/log4j-slf4j2-impl-2.25.4-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-slf4j2-impl/2.25.4/52a8e43b29eee3b9d6cd9bad696f5d2284d7053/log4j-slf4j2-impl-2.25.4.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.slf4j/jcl-over-slf4j/2.0.17/806e78a42437a25e55209e2e4e33544178dbf33e/jcl-over-slf4j-2.0.17-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.slf4j/jcl-over-slf4j/2.0.17/76ea503eb688f06556a9ba69995d7eab63e34531/jcl-over-slf4j-2.0.17.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.slf4j/log4j-over-slf4j/2.0.17/ae788eb0da4d31a31d3ec84a0192443580c1fcc4/log4j-over-slf4j-2.0.17-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.slf4j/log4j-over-slf4j/2.0.17/55e55c79a0b89ccc9e411049005c02b7514e0cf9/log4j-over-slf4j-2.0.17.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.slf4j/jul-to-slf4j/2.0.17/ddf86d49b5af339fd69a97d72e8ecf73a7953f6b/jul-to-slf4j-2.0.17-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.slf4j/jul-to-slf4j/2.0.17/524cb6ccc2b68a57604750e1ab8b13b5a786a6aa/jul-to-slf4j-2.0.17.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents.client5/httpclient5-win/5.2.3/90aa79e2e386854a9a58397b1c106e73ba4e3492/httpclient5-win-5.2.3-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents.client5/httpclient5-win/5.2.3/1dbd48e4af78dbd78a75545c950c1d5ae95ea935/httpclient5-win-5.2.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.codeborne/selenide-core/7.9.3/aa6aeb8557c2f4f2fd74aebcdcbdf08f29ef2d6/selenide-core-7.9.3-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.codeborne/selenide-core/7.9.3/366f8fe5654de1a38c11db0a7a62f0d5dffe7d2e/selenide-core-7.9.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.github.vividus-framework.JsonPath/json-path/0e32295fde/31739e23ee8f0d0772431ababf74b8ecfe648ffb/json-path-0e32295fde-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.github.vividus-framework.JsonPath/json-path/0e32295fde/8a97e42b88088d88dc8a32be76129c36cee37d9e/json-path-0e32295fde.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.qameta.allure/allure-generator/2.39.0/5057aa09fd897f1dbfaf87218f60acdb2272d604/allure-generator-2.39.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.qameta.allure/allure-generator/2.39.0/d258c537eedcbccd49a3026ea26bfd55f7d84eb2/allure-generator-2.39.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.qameta.allure/allure-plugin-api/2.39.0/2b6cdff50461a98daf3686feba11ebd71e57aa07/allure-plugin-api-2.39.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.qameta.allure/allure-plugin-api/2.39.0/2b0fc59b447cb74923bdbdc190eaed2a95121b81/allure-plugin-api-2.39.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.github.valfirst.browserup-proxy/browserup-proxy-mitm/3.3.0/2e98df3e2562d7e3d02057b16765a5c7e437af67/browserup-proxy-mitm-3.3.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.github.valfirst.browserup-proxy/browserup-proxy-mitm/3.3.0/4d4fc39ee5315398d3e1eec0cbcc2a8272a0c08a/browserup-proxy-mitm-3.3.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/de.vandermeer/asciitable/0.3.2/e77c09953612e6cbc7e93a6ee3935c5e35edc6d6/asciitable-0.3.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/de.vandermeer/asciitable/0.3.2/96ee630413aa5a03ac5cbb34c79c95f91f417caa/asciitable-0.3.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/de.vandermeer/ascii-utf-themes/0.0.1/90e0c7830dd86962ce308d6154806fc875bbe714/ascii-utf-themes-0.0.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/de.vandermeer/ascii-utf-themes/0.0.1/4e6354685bb4bf62742dd8f0bc2de338e048e978/ascii-utf-themes-0.0.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/de.vandermeer/char-translation/0.0.2/359ee3e51233505715bb7c350f13eaedeb527dc3/char-translation-0.0.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/de.vandermeer/char-translation/0.0.2/1f8a810c0b9a5b8269288b22f842b88b1262f238/char-translation-0.0.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/de.vandermeer/skb-interfaces/0.0.1/df9fdb3bcc0927abed1dfed0e3a443149b745228/skb-interfaces-0.0.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/de.vandermeer/skb-interfaces/0.0.1/78940adb54f8dbcebb9b6166ebd0ff52ca124b32/skb-interfaces-0.0.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.qameta.allure/allure-java-commons/2.34.0/e76484c70aae7fecb590868df3098aad440a4fae/allure-java-commons-2.34.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.qameta.allure/allure-java-commons/2.34.0/3fd4fc70b987682ac64df9ec8b4db4e3e48673fc/allure-java-commons-2.34.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.allurefw/allure1-model/1.0/9427a7625b28ae92108752ec2845559904d480c3/allure1-model-1.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.allurefw/allure1-model/1.0/cfd4d328364a7736448e42f088b53b5b8fb1c09d/allure1-model-1.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.jayway.jsonpath/json-path/2.9.0/a1ae84a6b97263c7ea566dfa73d5ac2271743e44/json-path-2.9.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.jayway.jsonpath/json-path/2.9.0/37fe2217f577b0b68b18e62c4d17a8858ecf9b69/json-path-2.9.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-core/2.25.4/381763a4232256177a3d70ec6cffd3a4b3f28d95/log4j-core-2.25.4-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-core/2.25.4/b963c3d6bfdf05c61ad47a74e9f9295131607df2/log4j-core-2.25.4.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-api/2.25.4/b0e4753da40534c674b6ff1b2ee3c4ab0c9c0f1f/log4j-api-2.25.4-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-api/2.25.4/89ff2217b193fb187b134aa6ebcbfa8a28b018a9/log4j-api-2.25.4.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.groovy/groovy/5.0.5/ee16340c5cd23b327447000b2b9fe96f4958e6ab/groovy-5.0.5-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.groovy/groovy/5.0.5/f85175b1eac43a999cdc4d14e80f1c89292a5154/groovy-5.0.5.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.springframework.vault/spring-vault-core/4.0.2/a8910dc595404fcb1b2582c69109e3900d54d744/spring-vault-core-4.0.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.springframework.vault/spring-vault-core/4.0.2/c4d83cedbab7ef3ae79d5c562aeac495d23536e/spring-vault-core-4.0.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/jbehave-spring/6.0.0-alpha.11/1aca96160df3ff1faf1ef37139f00ca631d04734/jbehave-spring-6.0.0-alpha.11-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.vividus/jbehave-spring/6.0.0-alpha.11/447d731a8d1ecd5c8d3ee927297c3a5b67ad9238/jbehave-spring-6.0.0-alpha.11.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.springframework/spring-context/7.0.7/a46f08ad0bcdca452dec64c2c03dd64c4d3416c5/spring-context-7.0.7-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.springframework/spring-context/7.0.7/bd71294ceaa815abcdbbf5e116c9382103845139/spring-context-7.0.7.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/jakarta.inject/jakarta.inject-api/2.0.1/569d6c5f18d6ff83c82152d1870cf0faf830c594/jakarta.inject-api-2.0.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/jakarta.inject/jakarta.inject-api/2.0.1/4c28afe1991a941d7702fe1362c365f0a8641d1e/jakarta.inject-api-2.0.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/commons-cli/commons-cli/1.11.0/6ca0f9ced7fdbe74fdc6cc19094bf985d2b0650c/commons-cli-1.11.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/commons-cli/commons-cli/1.11.0/a461452d3e31bebf2706323f8738ec44b19c96e1/commons-cli-1.11.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.jasypt/jasypt-spring4/1.9.3/46aa59feddd06cd93cdda9664823ee2d7842e2b2/jasypt-spring4-1.9.3-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.jasypt/jasypt-spring4/1.9.3/1759d8d81852c7c05451c9d1126f394122ed22ef/jasypt-spring4-1.9.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.opencsv/opencsv/5.12.0/b20d44f7a9c6399954563f9477a36cc8c25d2146/opencsv-5.12.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.opencsv/opencsv/5.12.0/bc55d53c0961f8b191c96276e778a9ec67f7dd58/opencsv-5.12.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-text/1.15.0/7a9a646b26a70bb7e5d3bafa7517e610a8c0fac3/commons-text-1.15.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-text/1.15.0/9899093aa40f0199d6c39b131b8f087cdb37e399/commons-text-1.15.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-compress/1.28.0/35c6f7682cb67429c381953106d89c278428d69a/commons-compress-1.28.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-compress/1.28.0/e482f2c7a88dac3c497e96aa420b6a769f59c8d7/commons-compress-1.28.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-collections4/4.5.0/cd8129982bd27070d10a9a37b616468ada48e9b8/commons-collections4-4.5.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-collections4/4.5.0/e5cf89f0c6e132fc970bd9a465fdcb8dbe94f75a/commons-collections4-4.5.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.konghq/unirest-java/3.14.5/7fa6786fd448a67742ae145d282a3456a132e42c/unirest-java-3.14.5-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.konghq/unirest-java/3.14.5/bb43cef05994d07795e99e0a548f9226dbb76fca/unirest-java-3.14.5.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpmime/4.5.13/f4f989a08a1ec3c84ad0aa110cb55590ccf2525/httpmime-4.5.13-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpmime/4.5.13/efc110bad4a0d45cda7858e6beee1d8a8313da5a/httpmime-4.5.13.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpclient/4.5.14/14321a360aa0e037c56d4c820747a84954d9196e/httpclient-4.5.14-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpclient/4.5.14/1194890e6f56ec29177673f2f12d0b8e627dec98/httpclient-4.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/commons-codec/commons-codec/1.22.0/2fcb8931b90c688d96fa41f330b7dd2d3b9472f1/commons-codec-1.22.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/commons-codec/commons-codec/1.22.0/6b3eb4beb7058c2a638f5f17bcb388649fd339dd/commons-codec-1.22.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.awaitility/awaitility/4.3.0/a7a6d13aaa125e6c1910ddedc56045b5c4b6a40f/awaitility-4.3.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.awaitility/awaitility/4.3.0/f0c0bc1e404e500bab3f498b922eaedeae1c0207/awaitility-4.3.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-java/4.33.0/14eb2b9d47d4910e4000dcf071aa86a610d14d26/selenium-java-4.33.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-java/4.33.0/2cc38c8dbef9d6e8774f05c2d2e8088180858ed4/selenium-java-4.33.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-chrome-driver/4.33.0/1611a38a45b97e491834c9fecd5352976671e364/selenium-chrome-driver-4.33.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-chrome-driver/4.33.0/87ac9f66aee4901425b84d4e6d093f5a2ffb17f2/selenium-chrome-driver-4.33.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-edge-driver/4.33.0/a4069ac4aed4610841f69509c88c141b78521e11/selenium-edge-driver-4.33.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-edge-driver/4.33.0/857a5156af7d592457a682ceefd726d562d7ccb3/selenium-edge-driver-4.33.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-firefox-driver/4.33.0/19c8f81aa76845fc8c7f9d5ad44adc38eb80aa51/selenium-firefox-driver-4.33.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-firefox-driver/4.33.0/6f15b600b055f2cee61600c0efdfbfa848b9d1a8/selenium-firefox-driver-4.33.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-ie-driver/4.33.0/b61480d885b4649357037918dcc9129c55babf53/selenium-ie-driver-4.33.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-ie-driver/4.33.0/f0609e34b70675495c1ed9859630e9d68b6ce7fc/selenium-ie-driver-4.33.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-safari-driver/4.33.0/301f7855cda5894adbc6d0323a4d3e1cc1bdf89e/selenium-safari-driver-4.33.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-safari-driver/4.33.0/89b52b82d62d7ee129b3242e93cf9aee8b05daed/selenium-safari-driver-4.33.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-chromium-driver/4.33.0/86c9756a513a36707c566cd9a761b59e57045367/selenium-chromium-driver-4.33.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-chromium-driver/4.33.0/30ba14ad6df821a5ee1ed691fbe04d2e3ea2df3b/selenium-chromium-driver-4.33.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-devtools-v135/4.33.0/cf1a4e8ef8bf98701fbcce9f43f689771f32eb01/selenium-devtools-v135-4.33.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-devtools-v135/4.33.0/ec829d09c9f4e5ca36bf94323ba373d58bbaf7d0/selenium-devtools-v135-4.33.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-devtools-v136/4.33.0/ec3d873feae9efb59278210e6a2999ce9e458b2f/selenium-devtools-v136-4.33.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-devtools-v136/4.33.0/781a3fdfb26cffed529801b8a329c9557a5a3c97/selenium-devtools-v136-4.33.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-devtools-v137/4.33.0/bdc74f4d52073edd5676813f3db9e12a52b25ef6/selenium-devtools-v137-4.33.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-devtools-v137/4.33.0/56e572bb614ee9a0ad1f49ab5e474c7eb231f74d/selenium-devtools-v137-4.33.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.6.0-jre/2bed5b59739647d36714d9db53746a660db7fdd7/guava-33.6.0-jre-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.6.0-jre/c376b13067cc99a5774403530953f7b05a91e218/guava-33.6.0-jre.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.github.classgraph/classgraph/4.8.184/817d42f4843e85259ce8b9c32c797a79f6f698f5/classgraph-4.8.184-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.github.classgraph/classgraph/4.8.184/a4f7ddec0f831dcf7ec3db32ae2c7e628c89f1a6/classgraph-4.8.184.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.github.java-diff-utils/java-diff-utils/4.16/99b5a2b91a72e56d5e81a777df308c2630c695da/java-diff-utils-4.16-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.github.java-diff-utils/java-diff-utils/4.16/cca1e7dc2460d0afeebc3fc4a3386eadede08c5a/java-diff-utils-4.16.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-jexl3/3.6.2/a155f39fc17d454f161e57c2c17703115d81e4a6/commons-jexl3-3.6.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-jexl3/3.6.2/f0b74f29794eae37f5bdd5e2ea36677350f0ce40/commons-jexl3-3.6.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/net.datafaker/datafaker/2.5.4/f91f0fabb07e88f70f6f4f08278c6416f777b39b/datafaker-2.5.4-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/net.datafaker/datafaker/2.5.4/afc8b76b45ae67ae7d7007fb5eb141934b5dd72b/datafaker-2.5.4.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.knowm.xchart/xchart/3.8.8/cadd4261fea46d1aadf1e4d6967dfcbf8b1a7437/xchart-3.8.8-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.knowm.xchart/xchart/3.8.8/b6af19bed8daf42322dfe471f80f62632b5415f8/xchart-3.8.8.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/de.rototor.pdfbox/graphics2d/3.0.1/ed4cb1609681dc2832f75af6d56791b34412bc94/graphics2d-3.0.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/de.rototor.pdfbox/graphics2d/3.0.1/660c5e7359e89403e14ebd8803ca3e12ab750eda/graphics2d-3.0.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.pdfbox/pdfbox/3.0.1/2e4252a9c972f7f9ec75aed7b56d267938290549/pdfbox-3.0.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.pdfbox/pdfbox/3.0.1/c76a2e9c5d36a95abf1a19e4f36728e542a438a6/pdfbox-3.0.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.pdfbox/fontbox/3.0.1/e6f31a6220aeb0e37c1d1d4cdcbcbcd9ae3fda6e/fontbox-3.0.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.pdfbox/fontbox/3.0.1/c33733423cee38f899b387daac71ab8fbf31a494/fontbox-3.0.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.pdfbox/pdfbox-io/3.0.1/48fb147c86948344462d614c0c46d5ebf036ccc6/pdfbox-io-3.0.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.pdfbox/pdfbox-io/3.0.1/111ec75f2754ce7706a2dffb476076484d321ee9/pdfbox-io-3.0.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.junit.jupiter/junit-jupiter-engine/5.10.1/624f71a8d76185f2ac8d234c686bbdab0bd28ae0/junit-jupiter-engine-5.10.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.junit.jupiter/junit-jupiter-engine/5.10.1/6c9ff773f9aa842b91d1f2fe4658973252ce2428/junit-jupiter-engine-5.10.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-devtools-v143/4.41.0/6ce140d959d70536fff1fe515345d236d942233b/selenium-devtools-v143-4.41.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-devtools-v143/4.41.0/848259e553bd9e239d06e23c9a9e92d03c021ff0/selenium-devtools-v143-4.41.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.springframework/spring-aop/7.0.7/6b021105012d8eaa69b84ffdff1ed7155a981a7f/spring-aop-7.0.7-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.springframework/spring-aop/7.0.7/21045648cc638653fb872da3b3fdd50b1cb7b370/spring-aop-7.0.7.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.springframework/spring-web/7.0.7/c52cfaee0980ada2a28f557146d44ca80f6dccbd/spring-web-7.0.7-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.springframework/spring-web/7.0.7/8c6ba7dd1ef6a3d9246b08885185806426daa7ec/spring-web-7.0.7.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.springframework/spring-beans/7.0.7/3653ba774eed1b904f9540f8d955f426c1e2d106/spring-beans-7.0.7-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.springframework/spring-beans/7.0.7/1278f23233223c480880b62234c96fb3545ba104/spring-beans-7.0.7.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.springframework/spring-expression/7.0.7/279c4186faa7c47a6850116f321b03f6433d97d0/spring-expression-7.0.7-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.springframework/spring-expression/7.0.7/90c3dc3174244786c33eb3a2be8c5006cfc7389b/spring-expression-7.0.7.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.springframework/spring-core/7.0.7/e6fc8ba8022db43cb8551929400c9f2e17fed966/spring-core-7.0.7-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.springframework/spring-core/7.0.7/4f85340fd463031cd93a0629a0323bb467ae51aa/spring-core-7.0.7.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-observation/1.16.5/195337a88056403586f0b5f6cc8cedb74cd3526e/micrometer-observation-1.16.5-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-observation/1.16.5/9dff48a7a9dd84d9083e30a36855bb21a7d6836e/micrometer-observation-1.16.5.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-commons/1.16.5/a5be796d443f899474d2fa90b20a7847d9a391c5/micrometer-commons-1.16.5-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-commons/1.16.5/f8c25a4e35d5049d41d8446b111b9891ae407881/micrometer-commons-1.16.5.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.jasypt/jasypt/1.9.3/9fe5c909addd00e1f3c27af8b64e22ee98922dcc/jasypt-1.9.3-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.jasypt/jasypt/1.9.3/d99ef9540f51c617f2a293b460f025d2ee563dd/jasypt-1.9.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.13.2/e28a0b248e9435c6b6863275b2e5c1569dfac888/gson-2.13.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.13.2/48b8230771e573b54ce6e867a9001e75977fe78e/gson-2.13.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.google.errorprone/error_prone_annotations/2.47.0/4ff4be7c53715e03ae4628a0070b3c65dc5979dd/error_prone_annotations-2.47.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.google.errorprone/error_prone_annotations/2.47.0/e64e70c8e2b5a30ce7f1b6c9e3eb7016881e0411/error_prone_annotations-2.47.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/commons-beanutils/commons-beanutils/1.11.0/24c7aeea758f0c9d1e2ae7b466aa71732c645e30/commons-beanutils-1.11.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/commons-beanutils/commons-beanutils/1.11.0/ac03ea606d13de04c2e4508227680faff151f491/commons-beanutils-1.11.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpasyncclient/4.1.5/1c49db8243e070aa56312f80efb71e5805bab17b/httpasyncclient-4.1.5-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpasyncclient/4.1.5/cd18227f1eb8e9a263286c1d7362ceb24f6f9b32/httpasyncclient-4.1.5.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/commons-logging/commons-logging/1.3.5/14ff56f1b42e654f92511a1bf29376e0da6d1f51/commons-logging-1.3.5-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/commons-logging/commons-logging/1.3.5/a3fcc5d3c29b2b03433aa2d2f2d2c1b1638924a1/commons-logging-1.3.5.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.dataformat/jackson-dataformat-properties/2.21.2/6062b3949e68327ac4565b5b1dc0713dcc313d5a/jackson-dataformat-properties-2.21.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.dataformat/jackson-dataformat-properties/2.21.2/3ee283961487a0059fb3e16ad4def580dbd76396/jackson-dataformat-properties-2.21.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.datatype/jackson-datatype-jdk8/2.21.2/60591b7d092ca1555aad8b1b3aaa0b5122f75850/jackson-datatype-jdk8-2.21.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.datatype/jackson-datatype-jdk8/2.21.2/222d829578930f27afa8d9b6842393824e2eb38/jackson-datatype-jdk8-2.21.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.datatype/jackson-datatype-jsr310/2.21.2/681aefa3c46586071742f588de85ce75451fdc90/jackson-datatype-jsr310-2.21.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.datatype/jackson-datatype-jsr310/2.21.2/65b0cef8d997561541b7db6bbb1f6d42913b60e0/jackson-datatype-jsr310-2.21.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.dataformat/jackson-dataformat-xml/2.21.2/a33c4da2d86fbf9d28e95f3d8d6206388b5493d1/jackson-dataformat-xml-2.21.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.dataformat/jackson-dataformat-xml/2.21.2/7aeeda1cef4980f51e0985e83519ec965c7a3fa6/jackson-dataformat-xml-2.21.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.module/jackson-module-jaxb-annotations/2.21.2/3170abd194b6747dff9eb7cec4b65680e228b11d/jackson-module-jaxb-annotations-2.21.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.module/jackson-module-jaxb-annotations/2.21.2/e432148db21fc721cfa2c4fa3af9f5edf5160353/jackson-module-jaxb-annotations-2.21.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-databind/2.21.2/f961dcbcac08d3472f6f26d9ff0f1bde2868e1b8/jackson-databind-2.21.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-databind/2.21.2/71ab8ff75b4fd74afdee0004173fdd15de1d6a28/jackson-databind-2.21.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-core/2.21.2/a6afc648b6ae14306ce3e7265c3730d625e68eb6/jackson-core-2.21.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-core/2.21.2/7d11eac823392f28d8ee7bda77eaadfccbab83e5/jackson-core-2.21.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml/2.21.2/3c7533f4f166cf6422ded9bf6125a111527bf6e9/jackson-dataformat-yaml-2.21.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml/2.21.2/61694c28cd9661c97cf160c9858ec9658360ae71/jackson-dataformat-yaml-2.21.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.yaml/snakeyaml/2.5/9a72ee95ec189bbdb58bb27bc921c3bd2977aa51/snakeyaml-2.5-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.yaml/snakeyaml/2.5/2d53ddec134280cb384c1e35d094e5f71c1f2316/snakeyaml-2.5.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.github.curious-odd-man/rgxgen/3.1/1c8ecad35959ba3607def5c8a159fae0c7a99fe8/rgxgen-3.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.github.curious-odd-man/rgxgen/3.1/59e5610dfd89af7a04894cf2578318a9d3e5c52c/rgxgen-3.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.googlecode.libphonenumber/libphonenumber/9.0.23/84beb39e3bbbc03087dbcd2264c898502cafbbd4/libphonenumber-9.0.23-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.googlecode.libphonenumber/libphonenumber/9.0.23/3ea2b1517acab474ef1af503f483d75fd4a159cb/libphonenumber-9.0.23.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.22.0/6becc23ca6cd78d33568418a18cec5b2aa5d435e/commons-io-2.22.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.22.0/5b1e18bc0ad651ed878029d83f88d9c8189fd51e/commons-io-2.22.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.freemarker/freemarker/2.3.34/7685a294c2db97a7efb94b5d8450e2ee073a9aeb/freemarker-2.3.34-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.freemarker/freemarker/2.3.34/c2fa47a1c3b6dcdfca90e952e51211967a4baa54/freemarker-2.3.34.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/tools.jackson.core/jackson-databind/3.1.2/6a2dca509cd94137d3c5f49b1a653737fc789ca8/jackson-databind-3.1.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/tools.jackson.core/jackson-databind/3.1.2/2550e04829fc14566ddab7b9564ba886a9c6a532/jackson-databind-3.1.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/tools.jackson.core/jackson-core/3.1.2/dd6e70dbbecd4b9cd51332f058447641b4b0a0b3/jackson-core-3.1.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/tools.jackson.core/jackson-core/3.1.2/d0da2e67ffb0b7cf5aba0436b315aa3eb3eb37ca/jackson-core-3.1.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.brotli/dec/0.1.2/c04c22a0f5a84e985bd04d2129638e590c1e5edc/dec-0.1.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.brotli/dec/0.1.2/c26a897ae0d524809eef1c786cc6183b4ddcc3b/dec-0.1.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.qameta.allure.plugins/behaviors-plugin/2.39.0/b5425976137a6d50d35127264ca4ff2a4e27613b/behaviors-plugin-2.39.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.qameta.allure.plugins/behaviors-plugin/2.39.0/2a43e0576a7d1832e2ec66b6acade68b1009415c/behaviors-plugin-2.39.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/javax.xml.bind/jaxb-api/2.3.1/e47264d065cecbc572ba99856fcc7da19a470ae3/jaxb-api-2.3.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/javax.xml.bind/jaxb-api/2.3.1/8531ad5ac454cc2deb9d4d32c40c4d7451939b5d/jaxb-api-2.3.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.google.zxing/javase/3.5.4/a357c94571c3e1e87934a1efbfdab52e87e4b4cf/javase-3.5.4-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.google.zxing/javase/3.5.4/5393a868b60694a181a8470a85f89a4bec3dce2e/javase-3.5.4.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.google.zxing/core/3.5.4/c2a8bf4ac17e71097d187f2d23755e1e6f1861e2/core-3.5.4-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.google.zxing/core/3.5.4/955fcd6bcd0723ddfb8ee6ed502d5fdf0e9676a9/core-3.5.4.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/net.java.dev.jna/jna-platform/5.13.0/e5e195977f4aad007d418a33401c43d1ae929134/jna-platform-5.13.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/net.java.dev.jna/jna-platform/5.13.0/88e9a306715e9379f3122415ef4ae759a352640d/jna-platform-5.13.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/net.java.dev.jna/jna/5.13.0/e55ddc56d092866b6d59822f825c253960a6e504/jna-5.13.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/net.java.dev.jna/jna/5.13.0/1200e7ebeedbe0d10062093f32925a912020e747/jna-5.13.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-annotations/2.21/3707cf0c88e3ad74a24c99e357906a53ea24b557/jackson-annotations-2.21-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-annotations/2.21/b1bc1868bf02dc0bd6c7836257a036a331005309/jackson-annotations-2.21.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/net.minidev/json-smart/2.5.0/7f51740e5d2aa84831af62084d5ae98a51fcb61d/json-smart-2.5.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/net.minidev/json-smart/2.5.0/57a64f421b472849c40e77d2e7cce3a141b41e99/json-smart-2.5.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.qameta.allure/allure-model/2.34.0/a56aed716c7932012dcc9053fb600ea5c91d6bde/allure-model-2.34.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.qameta.allure/allure-model/2.34.0/ca2b2057e73cd5e3cd74a7b34d53352c7911d73b/allure-model-2.34.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.jsoup/jsoup/1.22.1/c75019dd00ff7a7faf432f089886ccde8e4f5e7c/jsoup-1.22.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.jsoup/jsoup/1.22.1/9085290f1032d8bdd4ab0a279d176a4bd9e282ca/jsoup-1.22.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-ext-tables/0.62.2/d25be2a2839235e9ab7ea1346bf9068905f45120/flexmark-ext-tables-0.62.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-ext-tables/0.62.2/c95068a1450835c2695750ece82c996a7b57bbd3/flexmark-ext-tables-0.62.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark/0.62.2/9fd79d98221869b5213ae0a83cd158b535afb8ca/flexmark-0.62.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark/0.62.2/606a88e1d15aa8debd97cb5dfdf788ddc6fb5b5e/flexmark-0.62.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/javax.activation/javax.activation-api/1.2.0/1b4c6e77d35adab19794746d8ea753df30d77dca/javax.activation-api-1.2.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/javax.activation/javax.activation-api/1.2.0/85262acf3ca9816f9537ca47d5adeabaead7cb16/javax.activation-api-1.2.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.eclipse.angus/smtp/2.0.4/f93d04655c52a5cfcdba66940bb65d09dfa121da/smtp-2.0.4-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.eclipse.angus/smtp/2.0.4/3f2d3ed5e8140e41728e443591f4fdabeafab2ab/smtp-2.0.4.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.eclipse.angus/angus-core/2.0.4/eae63fed42c1356a2894e3b17a7a2c6a34d30a04/angus-core-2.0.4-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.eclipse.angus/angus-core/2.0.4/2e76454239b51d6a644e93879cb740840217338d/angus-core-2.0.4.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/jakarta.mail/jakarta.mail-api/2.1.3/e888fdb7b4f9f2f4ea147c0fa0d37e849dfac7cd/jakarta.mail-api-2.1.3-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/jakarta.mail/jakarta.mail-api/2.1.3/a327aa5f514ba86e80d54584417d7376ed2bde0e/jakarta.mail-api-2.1.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.bouncycastle/bcpkix-jdk18on/1.83/810779785a791ca8be5437cbef4a605f02e5a1e9/bcpkix-jdk18on-1.83-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.bouncycastle/bcpkix-jdk18on/1.83/3f4300d0441459bfa64a481c80062b002ff0cf65/bcpkix-jdk18on-1.83.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.bouncycastle/bcutil-jdk18on/1.83/ff8edd38a76c3bc5939903b6ca24cdccdb407e25/bcutil-jdk18on-1.83-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.bouncycastle/bcutil-jdk18on/1.83/da0747f51fe1774f8e922b498b9c3e0ebe87b2d4/bcutil-jdk18on-1.83.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.bouncycastle/bcprov-jdk18on/1.83/248f7d9de5899cb4b60d1bfcf853c925b7e3c197/bcprov-jdk18on-1.83-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.bouncycastle/bcprov-jdk18on/1.83/310e719f391bd9f4ee5103ca299c172643efb595/bcprov-jdk18on-1.83.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.antlr/ST4/4.0.8/6f23134f1c98dfce77f85defda31bfbce3e2a4ac/ST4-4.0.8-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.antlr/ST4/4.0.8/a1c55e974f8a94d78e2348fa6ff63f4fa1fae64/ST4-4.0.8.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.antlr/antlr4/4.5.1/a5738a01ca8db69d41cb0347f2cfb71f756a1d88/antlr4-4.5.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.antlr/antlr4/4.5.1/19a08f261dc2b7e1bc58c8f1038f766dccade74c/antlr4-4.5.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/net.minidev/accessors-smart/2.5.0/596cf1b2ac57a905102db8fb648c4080529f347f/accessors-smart-2.5.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/net.minidev/accessors-smart/2.5.0/aca011492dfe9c26f4e0659028a4fe0970829dd8/accessors-smart-2.5.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/ru.qatools.commons/properties/2.0.RC5/aed833bdb24c263fdacdda5e9b51163507fb4f63/properties-2.0.RC5-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/ru.qatools.commons/properties/2.0.RC5/9c90f0e4211aedcc39c18cd77b2268ddb6563bad/properties-2.0.RC5.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.github.baev/jaxb-utils/1.0/f32ccd8b4d6632b712b8038e6b036f4c43a46889/jaxb-utils-1.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.github.baev/jaxb-utils/1.0/7463f66662f5bc4ea6e61de04bfccfafe6125d67/jaxb-utils-1.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpcore-nio/4.4.13/449ca4fabab2bd78e230f89adb790946e999125/httpcore-nio-4.4.13-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpcore-nio/4.4.13/3f897ace4d7f10f0ea6a58f524a3b105dd483653/httpcore-nio-4.4.13.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpcore/4.4.16/229e4c0eae80465381ae02adf61bca5558360777/httpcore-4.4.16-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpcore/4.4.16/51cf043c87253c9f58b539c9f7e44c8894223850/httpcore-4.4.16.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.woodstox/woodstox-core/7.1.1/17e16973e079eabe56ec09d61786ad9a5bb5ddba/woodstox-core-7.1.1-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.fasterxml.woodstox/woodstox-core/7.1.1/76baad1b94513ea896e0a17388890a4c81edd0e0/woodstox-core-7.1.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.codehaus.woodstox/stax2-api/4.2.2/89bd0d99524eebd106cd1941bfb7469af95511f0/stax2-api-4.2.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.codehaus.woodstox/stax2-api/4.2.2/b0d746cadea928e5264f2ea294ea9a1bf815bbde/stax2-api-4.2.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.eclipse.angus/angus-activation/2.0.2/5f8bd295cc54dfc373b3b755ab531c2fd7fa3e06/angus-activation-2.0.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.eclipse.angus/angus-activation/2.0.2/41f1e0ddd157c856926ed149ab837d110955a9fc/angus-activation-2.0.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/jakarta.activation/jakarta.activation-api/2.1.3/b65beccd47ff05cf3f46e810d9eebed8d63a3793/jakarta.activation-api-2.1.3-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/jakarta.activation/jakarta.activation-api/2.1.3/fa165bd70cda600368eee31555222776a46b881f/jakarta.activation-api-2.1.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util/0.62.2/6e38dcd6bb4ccfc13d513aaba350404977fa85bd/flexmark-util-0.62.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-format/0.62.2/aded6673926aa21e792e083374d1b16bc3f2759f/flexmark-util-format-0.62.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-format/0.62.2/58548be1fc0682698721c0c278451a41f361d3a/flexmark-util-format-0.62.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-ast/0.62.2/efe4c65eb9953ec1ed53d3217331d5514e2b0abb/flexmark-util-ast-0.62.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-ast/0.62.2/c0b998d5570295f104a4ffee4f8eec305d7db327/flexmark-util-ast-0.62.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-builder/0.62.2/7d1a26aad0a2367a5aafa81d770118c9dc5065b9/flexmark-util-builder-0.62.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-builder/0.62.2/22c85efb51d4aa25540b8b0d880be7ad4a8baec1/flexmark-util-builder-0.62.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-dependency/0.62.2/d277ce77dfcb7754221cb02c6f8ea3fc0a46483e/flexmark-util-dependency-0.62.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-dependency/0.62.2/ae5afa76a669e06b3a65255c2ed775ede5cd3eb1/flexmark-util-dependency-0.62.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-html/0.62.2/ce2a4ebac7e5fc1b2278b1a31674766024b0ae08/flexmark-util-html-0.62.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-html/0.62.2/6d830cb37e48fd9dca44bf15fbc3a86aa7d82c5a/flexmark-util-html-0.62.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-options/0.62.2/db6a82151c00c30eefff95fdcefa5d0c5c02d39a/flexmark-util-options-0.62.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-options/0.62.2/d871763fff2226c271cc3333e98729ce6211065c/flexmark-util-options-0.62.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-sequence/0.62.2/57e3b6fab73a73e1a1848064c9ebbfe790da1967/flexmark-util-sequence-0.62.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-sequence/0.62.2/87af2803a63b5b07cc42d9c1d98f8ecd4f83fbcc/flexmark-util-sequence-0.62.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-collection/0.62.2/19a0505fa542b71940563f486ff977a145804891/flexmark-util-collection-0.62.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-collection/0.62.2/85253a62761533ce7709f81b0c581c8473f825ec/flexmark-util-collection-0.62.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-data/0.62.2/a259e94866b72eb68e230d21ab7edb37514f6a9/flexmark-util-data-0.62.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-data/0.62.2/2df8ce1abab2e40edc7d340962025ee1dd09fe02/flexmark-util-data-0.62.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-misc/0.62.2/d58ee9cde3eacde3922e4beeef4d687ac7930423/flexmark-util-misc-0.62.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-misc/0.62.2/18133dd81887c512e2f56feb3c14a8a1210f30ea/flexmark-util-misc-0.62.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-visitor/0.62.2/e0e51d876386588e52d87468aa4904481d7e0578/flexmark-util-visitor-0.62.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.vladsch.flexmark/flexmark-util-visitor/0.62.2/ca49bd94860a5ccedd82bde96ece831f16c66ff1/flexmark-util-visitor-0.62.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/de.erichseifert.vectorgraphics2d/VectorGraphics2D/0.13/ee04cd6e365a732bb8c884c36fd9782f96e01770/VectorGraphics2D-0.13-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/de.erichseifert.vectorgraphics2d/VectorGraphics2D/0.13/f1ad944da4c6b6a27d244d3a04ce1c67b8b026b6/VectorGraphics2D-0.13.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.madgag/animated-gif-lib/1.4/2072f2bd4f5e85679196895c5d46ce220892db19/animated-gif-lib-1.4-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.madgag/animated-gif-lib/1.4/b6ab3aa0a27499b6677153ebd59bbecb7ae8af41/animated-gif-lib-1.4.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.jcommander/jcommander/1.85/3edbf3a4f9fb71fd146c5393f3c4bc35a63721fb/jcommander-1.85-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.jcommander/jcommander/1.85/c6a75d1d1720c69a4cbb5409adee506bd5421f38/jcommander-1.85.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.github.jai-imageio/jai-imageio-core/1.4.0/48ffdb9d2066dd196271038f6d9598aba202ae46/jai-imageio-core-1.4.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/com.github.jai-imageio/jai-imageio-core/1.4.0/fb6d79b929556362a241b2f65a04e538062f0077/jai-imageio-core-1.4.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.12.Final/7e8a070c40196bc639dc9a6c715aacc464e8082e/netty-codec-native-quic-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.12.Final/632cc4feab6a0583e5a879e05c59acb4bef5d8b0/netty-codec-native-quic-4.2.12.Final-linux-x86_64.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.12.Final/7e8a070c40196bc639dc9a6c715aacc464e8082e/netty-codec-native-quic-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.12.Final/37988fd1ec666656915fd418aded37a01bc65941/netty-codec-native-quic-4.2.12.Final-linux-aarch_64.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.12.Final/7e8a070c40196bc639dc9a6c715aacc464e8082e/netty-codec-native-quic-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.12.Final/54a84890c0a4ef4b44e5c3919b09f67e229d6233/netty-codec-native-quic-4.2.12.Final-osx-x86_64.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.12.Final/7e8a070c40196bc639dc9a6c715aacc464e8082e/netty-codec-native-quic-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.12.Final/ca327d4c0132005fc0bcbe33c110c500083c0740/netty-codec-native-quic-4.2.12.Final-osx-aarch_64.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.12.Final/7e8a070c40196bc639dc9a6c715aacc464e8082e/netty-codec-native-quic-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.12.Final/e794e36f597a26879225ed839c2ee4687a1f21b7/netty-codec-native-quic-4.2.12.Final-windows-x86_64.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns-native-macos/4.2.12.Final/b78ba72eb5f9d9acecb17ce21b07453f9ab2239b/netty-resolver-dns-native-macos-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns-native-macos/4.2.12.Final/bd83e728616629cb62b1dd6ee2366498139dea23/netty-resolver-dns-native-macos-4.2.12.Final-osx-x86_64.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns-native-macos/4.2.12.Final/b78ba72eb5f9d9acecb17ce21b07453f9ab2239b/netty-resolver-dns-native-macos-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns-native-macos/4.2.12.Final/9c0ec22babf6e252937efb04ce2f7146117ef5/netty-resolver-dns-native-macos-4.2.12.Final-osx-aarch_64.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-epoll/4.2.12.Final/b862f1f1223c5cc33b5a4591d370dda794d53016/netty-transport-native-epoll-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-epoll/4.2.12.Final/d5e896a5de7e630a79cb3e02fc4de8a6e69ad4cd/netty-transport-native-epoll-4.2.12.Final-linux-x86_64.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-epoll/4.2.12.Final/b862f1f1223c5cc33b5a4591d370dda794d53016/netty-transport-native-epoll-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-epoll/4.2.12.Final/f38ab676b23253303e9591a0c44a4420391060aa/netty-transport-native-epoll-4.2.12.Final-linux-aarch_64.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-epoll/4.2.12.Final/b862f1f1223c5cc33b5a4591d370dda794d53016/netty-transport-native-epoll-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-epoll/4.2.12.Final/bd7e82bde38f496664df5f6eab2fbeec39e2cc19/netty-transport-native-epoll-4.2.12.Final-linux-riscv64.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-io_uring/4.2.12.Final/8a8fef0f1acce9cc472b7e5b6ad201d1c13089b0/netty-transport-native-io_uring-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-io_uring/4.2.12.Final/f7a984d53e8afce074a604dce4d1b1ab4618aeee/netty-transport-native-io_uring-4.2.12.Final-linux-x86_64.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-io_uring/4.2.12.Final/8a8fef0f1acce9cc472b7e5b6ad201d1c13089b0/netty-transport-native-io_uring-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-io_uring/4.2.12.Final/7f694b283217b9032ab1313de4171420b36793bc/netty-transport-native-io_uring-4.2.12.Final-linux-aarch_64.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-io_uring/4.2.12.Final/8a8fef0f1acce9cc472b7e5b6ad201d1c13089b0/netty-transport-native-io_uring-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-io_uring/4.2.12.Final/52c0038e24f3ffd0e1ad875a7787e52d5e19e969/netty-transport-native-io_uring-4.2.12.Final-linux-riscv64.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-kqueue/4.2.12.Final/498fe4e94c9925a80a7094e209d61a081b6fb5b3/netty-transport-native-kqueue-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-kqueue/4.2.12.Final/8f2507a08628216f5370537328f4f49c6da8806c/netty-transport-native-kqueue-4.2.12.Final-osx-x86_64.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-kqueue/4.2.12.Final/498fe4e94c9925a80a7094e209d61a081b6fb5b3/netty-transport-native-kqueue-4.2.12.Final-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-kqueue/4.2.12.Final/cd8f99aa6e75051b27098474b9f19e9b97526835/netty-transport-native-kqueue-4.2.12.Final-osx-aarch_64.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-exec/1.4.0/a0527874cc44dec351ce0073d6427f48ff147a2f/commons-exec-1.4.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-exec/1.4.0/e9061b21958bfaf1cb736eb22e36cbf02d8fe9f/commons-exec-1.4.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.antlr/antlr-runtime/3.5.2/5214ea45dd20d3a2e4caa6f1ad2248ad107e0daf/antlr-runtime-3.5.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.antlr/antlr-runtime/3.5.2/cd9cd41361c155f3af0f653009dcecb08d8b4afd/antlr-runtime-3.5.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.3/ce26e415ccafa10c6624a07bdb38d969110f568f/asm-9.3-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.3/8e6300ef51c1d801a7ed62d07cd221aca3a90640/asm-9.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/commons-collections/commons-collections/3.2.2/78c50ebda5784937ca1615fc0e1d0cb35857d572/commons-collections-3.2.2-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/commons-collections/commons-collections/3.2.2/8ad72fe39fa8c91eaaf12aadb21e0c3661fe26d5/commons-collections-3.2.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/15.0/e46282033fcc73c8b9eb55f297b264cee3680f29/annotations-15.0-sources.jar" kind="lib" path="C:/Users/Admin/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/15.0/d40ab99147584cf6cfb5245be67b3fee2c7220f9/annotations-15.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+</classpath>
